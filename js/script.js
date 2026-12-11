@@ -2,12 +2,12 @@
 const CONFIG = {
   calendlyUrl: "https://calendly.com/harisadeela/30min",
   email: "azaancr99@gmail.com",
-  socials: [
-    { label: "Instagram", url: "https://instagram.com/hattech" },
-    { label: "YouTube", url: "https://youtube.com/@hattech" },
-    { label: "LinkedIn", url: "https://linkedin.com/company/hattech" },
-    { label: "TikTok", url: "https://tiktok.com/@hattech" }
-  ]
+  // socials: [
+  //   { label: "Instagram", url: "https://instagram.com/hattech" },
+  //   { label: "YouTube", url: "https://youtube.com/@hattech" },
+  //   { label: "LinkedIn", url: "https://linkedin.com/company/hattech" },
+  //   { label: "TikTok", url: "https://tiktok.com/@hattech" }
+  // ]
 };
 
 /* Portfolio: add one entry per video. ratio: "16:9" or "9:16" */
@@ -31,8 +31,8 @@ function initLinks() {
   });
   const mail = $("#email"); mail.href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + CONFIG.email;
   mail.target = "_blank"; mail.rel = "noopener"; mail.textContent = CONFIG.email;
-  $("#socials").innerHTML = CONFIG.socials.map(s =>
-    `<a href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`).join("");
+  // $("#socials").innerHTML = CONFIG.socials.map(s =>
+  //   `<a href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`).join("");
   $("#year").textContent = new Date().getFullYear();
 }
 
